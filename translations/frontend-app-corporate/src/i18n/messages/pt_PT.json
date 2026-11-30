@@ -162,5 +162,10 @@
   "table.search.filter.placeholder": "Pesquisar por {searchFilds}",
   "table.filter.status": "Filtrar por {filterNames}",
   "table.learner.status.active": "Ativo",
-  "table.learner.status.inactive": "Inativo"
+  "table.learner.status.inactive": "Inativo",
+  "corporate.catalog.form.visibility.field": "Visibilidade",
+  "corporate.catalog.form.visibility.option.public": "Público",
+  "corporate.catalog.form.visibility.option.link_only": "Só com a ligação",
+  "corporate.catalog.form.visibility.option.invitation_only": "Só por convite",
+  "corporate.catalog.form.self.enrollment.invitation.only.hint": "A autoinscrição não está disponível para catálogos só por convite."
 }

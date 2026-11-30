@@ -162,5 +162,10 @@
   "table.search.filter.placeholder": "Search by {searchFilds}",
   "table.filter.status": "Filter by {filterNames}",
   "table.learner.status.active": "Active",
-  "table.learner.status.inactive": "Inactive"
+  "table.learner.status.inactive": "Inactive",
+  "corporate.catalog.form.visibility.field": "Visibility",
+  "corporate.catalog.form.visibility.option.public": "Public",
+  "corporate.catalog.form.visibility.option.link_only": "Link only",
+  "corporate.catalog.form.visibility.option.invitation_only": "Invitation only",
+  "corporate.catalog.form.self.enrollment.invitation.only.hint": "Self Enrollment is not available for Invitation only catalogs."
 }
