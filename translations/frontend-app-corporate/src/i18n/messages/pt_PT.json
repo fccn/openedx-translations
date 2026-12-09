@@ -162,5 +162,13 @@
   "table.search.filter.placeholder": "Pesquisar por {searchFilds}",
   "table.filter.status": "Filtrar por {filterNames}",
   "table.learner.status.active": "Ativo",
-  "table.learner.status.inactive": "Inativo"
+  "table.learner.status.inactive": "Inativo",
+  "corporate.catalog.form.visibility.field": "Visibilidade",
+  "corporate.catalog.form.visibility.option.public": "Público",
+  "corporate.catalog.form.visibility.option.link_only": "Só com a ligação",
+  "corporate.catalog.form.visibility.option.invitation_only": "Só por convite",
+  "corporate.catalog.form.self.enrollment.invitation.only.hint": "A autoinscrição não está disponível para catálogos só por convite.",
+  "corporate.catalog.form.visibility.help.public": "Aparece em Learning Paths para todos os utilizadores com sessão iniciada.",
+  "corporate.catalog.form.visibility.help.link_only": "Não aparece em Learning Paths. Qualquer utilizador com sessão iniciada que tenha a ligação do catálogo pode abri-lo.",
+  "corporate.catalog.form.visibility.help.invitation_only": "Só os seus formandos e os utilizadores convidados o podem ver e abrir."
 }
