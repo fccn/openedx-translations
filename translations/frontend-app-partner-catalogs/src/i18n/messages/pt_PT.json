@@ -19,6 +19,8 @@
   "learningpath.join.not_started": "Pode aderir a este catálogo a partir de {date}.",
   "learningpath.join.ended": "Este catálogo terminou a {date}.",
   "learningpath.join.unavailable": "Não pode aderir a este catálogo de momento.",
+  "learningpath.join.email_domain_not_allowed": "Este catálogo só aceita endereços de e-mail de determinados domínios, e o seu não é um deles. Contacte o seu gestor de formação para pedir um convite.",
+  "learningpath.join.account_not_activated": "Ative a sua conta para aderir a este catálogo: use a ligação do e-mail de ativação que lhe enviámos.",
   "learningpath.detail.back_to_my_catalogs": "Voltar aos Meus Catálogos",
   "learningpath.detail.learning_path_label": "Percurso de Aprendizagem:",
   "learningpath.detail.enrolling": "A inscrever...",
